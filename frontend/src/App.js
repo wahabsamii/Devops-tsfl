@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-const API_URL = "http://localhost:5000";
+const API_URL = "http://16.176.145.198:5000";
 // const API_URL = "http://3.26.176.187:5000";
 // const API_URL = "/api";
 
