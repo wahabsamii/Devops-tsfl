@@ -12,9 +12,10 @@ const PORT = 5000;
 // Middleware
 app.use(cors());
 app.use(express.json());
+const MONGODB_CONNECTION_STRING="mongodb+srv://aftabkhan48491:aftabkhan945@cluster0.qdqvxeg.mongodb.net/Orders_uk?retryWrites=true&w=majority&appName=Cluster0";
 
 // Database connection
-await mongoose.connect(process.env.MONGODB_CONNECTION_STRING)
+await mongoose.connect(MONGODB_CONNECTION_STRING)
     .then(() => console.log('DB is connected'));
 
 // Test route
