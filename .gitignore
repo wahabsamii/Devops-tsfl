@@ -1,8 +1,12 @@
-@"
-node_modules/
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+
+# Secrets
 .env
 .env.*
-build/
-dist/
-.DS_Store
-"@ | Set-Content .gitignore
+*.pem
