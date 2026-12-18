@@ -1,0 +1,18 @@
+services:
+  frontend:
+    image: abdulwahab945/todo-app-frontend:1.1
+    container_name: todo-app-frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  backend:
+    image: abdulwahab945/todo-app-backend:1.0
+    container_name: todo-app-backend
+    ports:
+      - "5000:5000"
+    env_file:
+      - ./backend/.env
+    restart: unless-stopped
